@@ -1,0 +1,5 @@
+# Your progress log is private. Never let it get committed anywhere.
+journal/entries.jsonl
+journal/think-first-log.md
+journal/*.jsonl
+journal/*.md

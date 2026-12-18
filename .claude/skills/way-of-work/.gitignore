@@ -1,0 +1,6 @@
+# Your framework and its history are private. Never let them get committed anywhere.
+framework/state.json
+framework/history.jsonl
+framework/*.json
+framework/*.jsonl
+framework/*.md
